@@ -1,0 +1,5 @@
+.env
+src/appstate.json
+node_modules
+src/allowed-chats.json
+src/owners.json
